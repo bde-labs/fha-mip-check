@@ -1,0 +1,23 @@
+{"loans": [
+  {"id": "BAD-2001", "program": "standard", "transaction": "purchase", "term_months": 360,
+   "purchase_price": "300000", "property_value": "310000",
+   "base_loan_amount": "289500", "ufmip_financed": true, "threshold": "726200",
+   "stated": {"ltv": "98.19"}},
+  {"id": "BAD-2002", "program": "standard", "transaction": "purchase", "term_months": 360,
+   "purchase_price": "300000", "property_value": "310000",
+   "base_loan_amount": "289500", "ufmip_financed": true, "threshold": "726200",
+   "stated": {"ufmip": "5000", "total_loan_amount": "294566"}},
+  {"id": "BAD-2003", "program": "standard", "transaction": "purchase", "term_months": 360,
+   "purchase_price": "300000", "property_value": "310000",
+   "base_loan_amount": "289500", "ufmip_financed": true, "threshold": "726200",
+   "stated": {"total_loan_amount": "294566.25"}},
+  {"id": "BAD-2004", "program": "standard", "transaction": "purchase", "term_months": 360,
+   "purchase_price": "300000", "property_value": "310000",
+   "base_loan_amount": "289500", "ufmip_financed": true, "threshold": "726200",
+   "stated": {"annual_mip_bps": "50", "mip_duration": "11y"}},
+  {"id": "BAD-2005", "program": "standard", "transaction": "refinance", "term_months": 180,
+   "property_value": "1000000", "acquired_within_12_months": true,
+   "purchase_price": "900000", "improvements": "10000",
+   "base_loan_amount": "810000", "ufmip_financed": false, "threshold": "726200",
+   "stated": {"annual_mip_bps": "40", "mip_duration": "term"}}
+]}
